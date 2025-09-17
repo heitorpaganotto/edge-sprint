@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "Heitor Paganotto",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": -21.92, "left": -24, "attrs": {} },
+    { "type": "dht22", "id": "dht1", "top": -150, "left": 120, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht2", "top": -143.7, "left": 196.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:15", "dht1:DAT", "green", [ "h0" ] ],
+    [ "esp:3V3", "dht1:VCC", "red", [ "v0" ] ],
+    [ "esp:GND.1", "dht1:GND", "black", [ "v0" ] ],
+    [ "esp:D23", "dht2:GND", "cyan", [ "h-173.29", "v-182.4", "h403.2", "v153.6" ] ],
+    [ "esp:EN", "dht2:VCC", "magenta", [ "h0" ] ],
+    [ "esp:D2", "dht2:SDA", "black", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
